@@ -1,0 +1,4 @@
+project_id = "lwjuhlkvxvxcwtvsgmcu"
+
+[functions.login-with-dni]
+verify_jwt = false
